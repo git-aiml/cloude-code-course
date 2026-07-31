@@ -1014,7 +1014,7 @@ make dev-stop
 - ✅ Built-in safety checks
 - ✅ Self-documenting with `make help`
 
-**See [QUICKSTART.md](./QUICKSTART.md) for complete Make guide.**
+**See [QUICKSTART.md](QUICKSTART.md) for complete Make guide.**
 
 ---
 
@@ -2879,9 +2879,9 @@ docker compose logs postgres
 - Create new issue with logs and system info
 
 **4. Documentation**
-- [README.md](./README.md) - Project overview
-- [SETUP.md](./SETUP.md) - Traditional setup
-- [TECHNICAL-ARCHITECTURE.md](./TECHNICAL-ARCHITECTURE.md) - Architecture details
+- [README.md](../README.md) - Project overview
+- [SETUP.md](SETUP.md) - Traditional setup
+- [TECHNICAL-ARCHITECTURE.md](TECHNICAL-ARCHITECTURE.md) - Architecture details
 
 ### Reporting Issues
 

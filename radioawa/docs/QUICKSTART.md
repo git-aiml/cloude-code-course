@@ -84,7 +84,7 @@ docker compose -f docker-compose.prod.yml --env-file .env.prod up -d
 - Deploying to a server
 - Testing production build locally
 - Performance testing
-- See [DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md) for details
+- See [DOCKER-DEPLOYMENT.md](DOCKER-DEPLOYMENT.md) for details
 
 ---
 
@@ -746,9 +746,9 @@ npm run test:coverage      # Frontend coverage
 
 ## Next Steps
 
-- **Customize**: See [README.md](./README.md) for customization options
-- **Deploy**: See [DEPLOYMENT.md](./DEPLOYMENT.md) for production deployment
-- **Setup Details**: See [SETUP.md](./SETUP.md) for detailed setup instructions
+- **Customize**: See [README.md](../README.md) for customization options
+- **Deploy**: See [DEPLOYMENT.md](DEPLOYMENT.md) for production deployment
+- **Setup Details**: See [SETUP.md](SETUP.md) for detailed setup instructions
 
 ---
 

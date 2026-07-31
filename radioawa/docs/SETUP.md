@@ -2,9 +2,9 @@
 
 This guide provides step-by-step instructions for setting up the radioawa streaming platform on your local machine.
 
-> **⭐ Recommended: Quick Setup with Make + Docker**: The easiest way to get started is using Make targets with Docker. Just run `make dev-build` and you're done! No manual installation of Java, Node.js, or PostgreSQL required. See [README.md](./README.md#why-use-make-targets-recommended-approach) for why Make is recommended.
+> **⭐ Recommended: Quick Setup with Make + Docker**: The easiest way to get started is using Make targets with Docker. Just run `make dev-build` and you're done! No manual installation of Java, Node.js, or PostgreSQL required. See [README.md](../README.md#why-use-make-targets-recommended-approach) for why Make is recommended.
 >
-> **💡 Alternative: Docker without Make**: For Docker setup with manual commands, see [DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md).
+> **💡 Alternative: Docker without Make**: For Docker setup with manual commands, see [DOCKER-DEPLOYMENT.md](DOCKER-DEPLOYMENT.md).
 >
 > This guide is for **traditional/manual setup** if you prefer to run services directly on your host machine without Docker or need to understand the detailed installation process.
 
@@ -675,7 +675,7 @@ After successful setup:
    - Create admin panel
 
 5. **Deploy to Production**
-   - See [DEPLOYMENT.md](./DEPLOYMENT.md) for production deployment guide
+   - See [DEPLOYMENT.md](DEPLOYMENT.md) for production deployment guide
 
 ## Getting Help
 
@@ -683,8 +683,8 @@ If you encounter issues not covered here:
 
 1. Check the browser console (F12) for error messages
 2. Check backend logs in the terminal
-3. Review the main [README.md](./README.md)
-4. Check the [DEPLOYMENT.md](./DEPLOYMENT.md) for production-specific issues
+3. Review the main [README.md](../README.md)
+4. Check the [DEPLOYMENT.md](DEPLOYMENT.md) for production-specific issues
 
 ## Summary of Commands
 

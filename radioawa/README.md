@@ -279,7 +279,7 @@ docker compose up -d
 - ✅ Isolated from your system
 - ✅ Full control over Docker commands
 
-See [DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md) for complete Docker documentation.
+See [DOCKER-DEPLOYMENT.md](docs/DOCKER-DEPLOYMENT.md) for complete Docker documentation.
 
 ---
 
@@ -551,7 +551,7 @@ git push
 # 5. Once green, PR is ready to merge
 ```
 
-**📘 For complete CI/CD documentation, troubleshooting, and best practices, see [CI-CD.md](./CI-CD.md)**
+**📘 For complete CI/CD documentation, troubleshooting, and best practices, see [CI-CD.md](docs/CI-CD.md)**
 
 ## Security
 
@@ -636,7 +636,7 @@ For comprehensive security documentation, including:
 - Security best practices
 - Known limitations and future enhancements
 
-See **[SECURITY.md](./SECURITY.md)**
+See **[SECURITY.md](frontend/SECURITY.md)**
 
 ## Multi-Station Configuration
 
@@ -681,16 +681,16 @@ VALUES (
 - Video codec: H.264 (for video streams)
 
 **See also:**
-- [TECHNICAL-ARCHITECTURE.md](./TECHNICAL-ARCHITECTURE.md) - Complete multi-station architecture
-- [HINDI-STREAM-OPTIONS.md](./HINDI-STREAM-OPTIONS.md) - Hindi radio stream sources
-- [DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md) - Docker deployment with multi-station setup
+- [TECHNICAL-ARCHITECTURE.md](docs/TECHNICAL-ARCHITECTURE.md) - Complete multi-station architecture
+- [HINDI-STREAM-OPTIONS.md](docs/HINDI-STREAM-OPTIONS.md) - Hindi radio stream sources
+- [DOCKER-DEPLOYMENT.md](docs/DOCKER-DEPLOYMENT.md) - Docker deployment with multi-station setup
 
 ## API Endpoints
 
 ### Postman Collection
 Import the complete API collection for easy testing:
 - **File:** `backend/radioawa-api-collection.postman.json`
-- **Guide:** [POSTMAN-GUIDE.md](./POSTMAN-GUIDE.md)
+- **Guide:** [POSTMAN-GUIDE.md](docs/POSTMAN-GUIDE.md)
 
 Import to Postman: **Import** → Select file → Done!
 
@@ -792,7 +792,7 @@ Get simulated metadata for Hindi station.
 - Maximum 20 votes per hour per IP address per station
 - Returns HTTP 429 (Too Many Requests) when limit exceeded
 
-See [POSTMAN-GUIDE.md](./POSTMAN-GUIDE.md) for all endpoints and testing examples.
+See [POSTMAN-GUIDE.md](docs/POSTMAN-GUIDE.md) for all endpoints and testing examples.
 
 ## Database Management
 
@@ -971,28 +971,28 @@ The radioawa player works on all modern browsers:
 
 ### Getting Started
 - [README.md](./README.md) - This file (overview and quick start)
-- [QUICKSTART.md](./QUICKSTART.md) - Quick start guide with scripts
-- [START-HERE.md](./START-HERE.md) - New user orientation
-- [SETUP.md](./SETUP.md) - Detailed setup and installation
+- [QUICKSTART.md](docs/QUICKSTART.md) - Quick start guide with scripts
+- [START-HERE.md](docs/0START-HERE.md) - New user orientation
+- [SETUP.md](docs/SETUP.md) - Detailed setup and installation
 
 ### Features & Implementation
-- [TECHNICAL-ARCHITECTURE.md](./TECHNICAL-ARCHITECTURE.md) - Complete system architecture
-- [BUG-FIXES.md](./BUG-FIXES.md) - Bug fixes and resolutions
-- [HINDI-STREAM-OPTIONS.md](./HINDI-STREAM-OPTIONS.md) - Hindi radio stream sources
+- [TECHNICAL-ARCHITECTURE.md](docs/TECHNICAL-ARCHITECTURE.md) - Complete system architecture
+- [BUG-FIXES.md](docs/BUG-FIXES.md) - Bug fixes and resolutions
+- [HINDI-STREAM-OPTIONS.md](docs/HINDI-STREAM-OPTIONS.md) - Hindi radio stream sources
 
 ### Testing & CI/CD
-- [TESTING-FRAMEWORK.md](./TESTING-FRAMEWORK.md) - Complete testing guide (JUnit 5, Vitest)
-- [CI-CD.md](./CI-CD.md) - Continuous Integration/Deployment pipeline guide
+- [TESTING-FRAMEWORK.md](docs/TESTING-FRAMEWORK.md) - Complete testing guide (JUnit 5, Vitest)
+- [CI-CD.md](docs/CI-CD.md) - Continuous Integration/Deployment pipeline guide
   - Pipeline architecture and jobs
   - When and how pipeline runs
   - Understanding and fixing failures
   - Security scanning integration
   - Developer workflow and best practices
-- [POSTMAN-GUIDE.md](./POSTMAN-GUIDE.md) - API testing with Postman
+- [POSTMAN-GUIDE.md](docs/POSTMAN-GUIDE.md) - API testing with Postman
 - `backend/radioawa-api-collection.postman.json` - Postman collection
 
 ### Security
-- [SECURITY.md](./SECURITY.md) - Security scanning guide (Trivy, Dependabot)
+- [SECURITY.md](frontend/SECURITY.md) - Security scanning guide (Trivy, Dependabot)
   - Why security scanning is important
   - Tools evaluation and selection
   - Running security scans locally
@@ -1000,8 +1000,8 @@ The radioawa player works on all modern browsers:
   - Vulnerability disclosure process
 
 ### Deployment
-- [DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md) - Docker deployment (recommended)
-- [DEPLOYMENT.md](./DEPLOYMENT.md) - Traditional production deployment
+- [DOCKER-DEPLOYMENT.md](docs/DOCKER-DEPLOYMENT.md) - Docker deployment (recommended)
+- [DEPLOYMENT.md](docs/DEPLOYMENT.md) - Traditional production deployment
 
 ## Current Implementation Status
 
@@ -1046,7 +1046,7 @@ The radioawa player works on all modern browsers:
 - [ ] Real-time listener count
 - [ ] Multi-language support
 
-See [TECHNICAL-ARCHITECTURE.md](./TECHNICAL-ARCHITECTURE.md) for detailed roadmap.
+See [TECHNICAL-ARCHITECTURE.md](docs/TECHNICAL-ARCHITECTURE.md) for detailed roadmap.
 
 ## License
 

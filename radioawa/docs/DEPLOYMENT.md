@@ -2,7 +2,7 @@
 
 This guide covers deploying radioawa to production environments.
 
-> **💡 Quick Deployment with Docker (Recommended)**: For the fastest and most reliable deployment, see [DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md). The Docker deployment is production-ready with security hardening, multi-stage builds, and automated database initialization.
+> **💡 Quick Deployment with Docker (Recommended)**: For the fastest and most reliable deployment, see [DOCKER-DEPLOYMENT.md](DOCKER-DEPLOYMENT.md). The Docker deployment is production-ready with security hardening, multi-stage builds, and automated database initialization.
 >
 > This guide is for **traditional/manual deployment** if you prefer VPS hosting or platform-as-a-service solutions.
 
@@ -160,7 +160,7 @@ ab -n 100 -c 10 http://localhost:8081/api/health
 # Expected: Response time < 100ms, success rate > 99%
 ```
 
-For detailed testing documentation, see [TESTING-FRAMEWORK.md](./TESTING-FRAMEWORK.md)
+For detailed testing documentation, see [TESTING-FRAMEWORK.md](../TESTING-FRAMEWORK.md)
 
 ## Pre-Deployment Checklist
 
@@ -471,7 +471,7 @@ Create `vercel.json`:
 
 ### Option 3: Docker Deployment (Recommended)
 
-RadioAwa includes complete Docker support with development and production configurations. For detailed Docker deployment instructions, see **[DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md)**.
+RadioAwa includes complete Docker support with development and production configurations. For detailed Docker deployment instructions, see **[DOCKER-DEPLOYMENT.md](DOCKER-DEPLOYMENT.md)**.
 
 #### Quick Docker Deployment
 
@@ -509,7 +509,7 @@ For full Docker documentation including:
 - Troubleshooting
 - Docker best practices
 
-See: **[DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md)**
+See: **[DOCKER-DEPLOYMENT.md](DOCKER-DEPLOYMENT.md)**
 
 ## Multi-Station Configuration
 
@@ -865,8 +865,8 @@ sudo systemctl start radioawa-backend
 
 ## Support and Resources
 
-- [Main README](./README.md)
-- [Setup Guide](./SETUP.md)
+- [Main README](../README.md)
+- [Setup Guide](SETUP.md)
 - Spring Boot Documentation: https://spring.io/projects/spring-boot
 - React Documentation: https://react.dev/
 - HLS.js Documentation: https://github.com/video-dev/hls.js/

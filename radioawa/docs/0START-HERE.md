@@ -11,13 +11,14 @@ The simplest guide to get radioawa streaming in under 2 minutes.
 If you have Docker installed, use Make targets for the simplest experience:
 
 ```bash
+make status       # Check status of all the containers(Check Docker Daemon)
 make dev          # Start everything
 make status       # Check what's running
 make dev-stop     # Stop everything
 ```
 
 **Why Make?** Simple commands, handles Docker complexity, prevents common mistakes.
-See [README.md](./README.md) for complete Make guide.
+See [README.md](../README.md) for complete Make guide.
 
 ### Using Scripts (Traditional Setup)
 
@@ -98,9 +99,9 @@ chmod +x *.sh
 ### Still having issues?
 
 See detailed guides:
-- [QUICKSTART.md](./QUICKSTART.md) - Full quick start guide
-- [SETUP.md](./SETUP.md) - Detailed setup instructions
-- [README.md](./README.md) - Complete project documentation
+- [QUICKSTART.md](QUICKSTART.md) - Full quick start guide
+- [SETUP.md](SETUP.md) - Detailed setup instructions
+- [README.md](../README.md) - Complete project documentation
 
 ---
 
@@ -187,9 +188,9 @@ Once you have it running:
 2. ✅ Rate some songs and watch the counts update
 3. ✅ Explore the multi-station database in PostgreSQL
 4. ✅ Run the test suite: `mvn test` and `npm run test`
-5. ✅ Explore the code structure in [README.md](./README.md)
-6. ✅ Learn Docker deployment in [DOCKER-DEPLOYMENT.md](./DOCKER-DEPLOYMENT.md)
-7. ✅ Learn traditional deployment in [DEPLOYMENT.md](./DEPLOYMENT.md)
+5. ✅ Explore the code structure in [README.md](../README.md)
+6. ✅ Learn Docker deployment in [DOCKER-DEPLOYMENT.md](DOCKER-DEPLOYMENT.md)
+7. ✅ Learn traditional deployment in [DEPLOYMENT.md](DEPLOYMENT.md)
 
 ---
 

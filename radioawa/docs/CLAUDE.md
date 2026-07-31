@@ -693,7 +693,7 @@ RadioAWA uses **GitHub Actions** for continuous integration and deployment. The 
 
 **Real Impact**: The pipeline caught a rate-limiting bug and a Tomcat RCE vulnerability (CVE-2025-24813) before they reached production—preventing potential production incidents.
 
-💡 **For complete documentation**, see [CI-CD.md](./CI-CD.md) which includes ROI analysis, real-world examples, and troubleshooting guides.
+💡 **For complete documentation**, see [CI-CD.md](CI-CD.md) which includes ROI analysis, real-world examples, and troubleshooting guides.
 
 ---
 
@@ -825,7 +825,7 @@ jobs:
 
 ### For Complete Documentation
 
-Refer users to [CI-CD.md](./CI-CD.md) for:
+Refer users to [CI-CD.md](CI-CD.md) for:
 - Detailed pipeline architecture
 - Troubleshooting guide
 - Developer workflow best practices

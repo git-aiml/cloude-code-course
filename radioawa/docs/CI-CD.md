@@ -860,10 +860,10 @@ For the full GitHub Actions experience, use [act](https://github.com/nektos/act)
 
 ## Related Documentation
 
-- [TESTING-FRAMEWORK.md](./TESTING-FRAMEWORK.md) - Detailed testing guide
-- [SECURITY.md](./SECURITY.md) - Security vulnerability handling
-- [QUICKSTART.md](./QUICKSTART.md) - Makefile commands and workflows
-- [CLAUDE.md](./CLAUDE.md) - AI assistant guidelines (includes CI/CD section)
+- [TESTING-FRAMEWORK.md](TESTING-FRAMEWORK.md) - Detailed testing guide
+- [SECURITY.md](../frontend/SECURITY.md) - Security vulnerability handling
+- [QUICKSTART.md](QUICKSTART.md) - Makefile commands and workflows
+- [CLAUDE.md](CLAUDE.md) - AI assistant guidelines (includes CI/CD section)
 
 ---
 

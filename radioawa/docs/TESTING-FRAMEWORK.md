@@ -730,7 +730,7 @@ make test-api
 - ✅ No need to install Java, Node.js, or dependencies locally
 - ✅ Simple, memorable commands
 
-**See [README.md](./README.md#why-use-make-targets-recommended-approach) for more on why Make is recommended.**
+**See [README.md](../README.md#why-use-make-targets-recommended-approach) for more on why Make is recommended.**
 
 ---
 
